@@ -1,0 +1,12 @@
+# Compiled output
+/out/
+*.class
+
+# Runtime backup / test data
+park_backup.txt
+park_corrupt.txt
+
+# IDE
+.idea/
+*.iml
+.vscode/

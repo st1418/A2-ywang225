@@ -1,0 +1,15 @@
+GenAI 使用声明（GenAI Declaration）
+
+请根据你的实际情况保留其中一条，并把工具名称和用途补充完整后随作业提交。
+
+--- 选项 A：未使用 GenAI ---
+I acknowledge that I have not knowingly used GenAI to complete this assessment.
+
+--- 选项 B：使用了 GenAI（须符合本单元 Level 2 条件） ---
+I acknowledge that I have used Generative AI tools to complete this assessment
+in accordance with the conditions outlined in the Assessment Brief.
+
+I used [填写 GenAI 工具名称，例如 Trae / ChatGPT] to
+  - [填写实际用途，例如：调试编译与运行错误、查阅 Java API（集合、接口、并发、文件 I/O）用法、梳理设计思路]
+
+所有代码均由本人理解并能够逐段解释；代码与注释由本人完成；讲解视频由本人独立录制。
