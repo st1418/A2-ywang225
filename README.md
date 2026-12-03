@@ -1,5 +1,7 @@
 # A2-ywang225 — PROG2004 OOP Assessment 2
 
+GitHub 仓库：https://github.com/st1418/A2-ywang225
+
 ## 项目结构
 - `src/AssignmentTwo.java` — 主类，main 方法分 8 个部分演示系统功能。
 - `src/park/` — 系统各类源码（Staff、Visitor、Inspectable、Attraction、Ride、Show、Toilet、Park、ParkFileStore、ConcurrentParkRunner）。
