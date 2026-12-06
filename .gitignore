@@ -10,3 +10,6 @@ park_corrupt.txt
 .idea/
 *.iml
 .vscode/
+
+# Word temporary lock files
+~$*
